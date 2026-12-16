@@ -26,11 +26,10 @@ Atualmente, as marcações são realizadas por meio de tabelas preenchidas manua
 
 | Integrante           | Curso/Período | LinkedIn  | GitHub    |
 | -------------------- | ------------- | --------- | --------- |
-| Nome do integrante 1 | A definir     | A definir | A definir |
-| Nome do integrante 2 | A definir     | A definir | A definir |
-| Nome do integrante 3 | A definir     | A definir | A definir |
-| Nome do integrante 4 | A definir     | A definir | A definir |
-| Nome do integrante 5 | A definir     | A definir | A definir |
+| Kleber Marcio 1 | GTI / 3° Período | Kleber Márcio Transmissões  | kmsom25 |
+| Victor Gabriel 2 | GTI | VICTOR GABRIEL lira |  |
+| José Antonio 3 | GTI | José Antonio | A definir |
+| Pedro Henrique 4 | ADS | A definir | A definir |
 
 **Instituição:** Faculdade FASUP
 
