@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- TROQUE AQUI: Nome do Projeto na aba do navegador -->
+  <title>TechFounder — MVP Ideathon FASUP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGAÇÃO (SEGUE OS 6 BLOCOS DO PITCH) -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <!-- TROQUE AQUI: Nome do Projeto -->
+      <a href="#" class="logo">TechFounder</a>
+      <nav class="nav-links">
+        <a href="#problema">1. Problema</a>
+        <a href="#solucao">2. Solução</a>
+        <a href="#justificativa">3. Justificativa</a>
+        <a href="#validacao">4. Validação</a>
+        <a href="#projecao">5. Projeção</a>
+        <a href="#equipe">6. Time</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- TOPO / HERO (APRESENTAÇÃO DIRETA DO PROJETO) -->
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="badge">Ideathon FASUP • GTI 1º + ADS 3º</span>
+      <!-- TROQUE AQUI: Nome do Projeto -->
+      <h1>TechFounder</h1>
+      <!-- TROQUE AQUI: Proposta de Valor em 1 frase -->
+      <p class="subtitle">Recupere objetos perdidos no campus de forma rápida, organizada e segura.</p>
+      <div class="hero-actions">
+        <a href="#problema" class="btn-primary">Iniciar Apresentação ↓</a>
+        <a href="#validacao" class="btn-secondary">Ver Validação &amp; Vitrine</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOCO 1 DO PITCH: PROBLEMA ("O mercado e a dor são esses") -->
+  <section id="problema" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Bloco 01 • O Problema</span>
+        <h2 class="section-title">A Dor Real no Dia a Dia</h2>
+      </div>
+      <div class="card card-highlight">
+        <!-- TROQUE AQUI: Descrição do cenário e problema real -->
+        <h3>Objetos esquecidos no campus sem canal centralizado de devolução</h3>
+        <p>
+          Todos os dias, alunos e professores esquecem garrafas, carregadores, casacos e materiais nas salas e laboratórios da faculdade. Sem um sistema único de registro, quem encontra não sabe a quem entregar e o dono não sabe onde procurar.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOCO 2 DO PITCH: SOLUÇÃO ("A minha solução é essa") -->
+  <section id="solucao" class="section bg-soft">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Bloco 02 • A Solução</span>
+        <h2 class="section-title">Nosso MVP e Casos de Uso Principais</h2>
+        <!-- TROQUE AQUI: Resumo da solução -->
+        <p class="section-desc">
+          Um mural digital enxuto focado nas duas ações essenciais para conectar quem achou ao verdadeiro dono.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <span class="step-badge">Caso de Uso 01</span>
+          <!-- TROQUE AQUI: Caso de Uso 1 -->
+          <h3>Cadastrar Item Encontrado</h3>
+          <p>Qualquer pessoa registra o objeto achado informando nome, descrição, local e data de recebimento.</p>
+        </div>
+        <div class="card">
+          <span class="step-badge">Caso de Uso 02</span>
+          <!-- TROQUE AQUI: Caso de Uso 2 -->
+          <h3>Buscar e Reivindicar Objeto</h3>
+          <p>O aluno consulta os itens disponíveis na vitrine, identifica seu pertence e solicita a retirada mediante conferência.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOCO 3 DO PITCH: JUSTIFICATIVA ("Eu faço isso por isso") -->
+  <section id="justificativa" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Bloco 03 • Justificativa &amp; LGPD</span>
+        <h2 class="section-title">Por Que Construímos Assim?</h2>
+        <p class="section-desc">
+          Decisões de engenharia e privacidade que tornam o sistema seguro, simples de adotar e aderente à LGPD desde o primeiro dia.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>1. Minimização de Dados</h3>
+          <!-- TROQUE AQUI: Justificativa de dados mínimos -->
+          <p>Coletamos apenas <strong>nome, matrícula e contato</strong>. Evitamos CPF ou endereço residencial para eliminar riscos de exposição.</p>
+        </div>
+        <div class="card">
+          <h3>2. Consentimento Transparente</h3>
+          <!-- TROQUE AQUI: Justificativa de consentimento -->
+          <p>O cadastro exige um <strong>checkbox obrigatório</strong> informando que o contato será usado exclusivamente para devolução.</p>
+        </div>
+        <div class="card">
+          <h3>3. Validação e Descarte</h3>
+          <!-- TROQUE AQUI: Justificativa de regra e descarte -->
+          <p>A retirada só é liberada após confirmação dos dados do item, e o contato pessoal é excluído logo após a entrega.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOCO 4 DO PITCH: VALIDAÇÃO ("A validação é essa e os resultados parciais são esses") -->
+  <section id="validacao" class="section bg-soft">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Bloco 04 • Validação do MVP</span>
+        <h2 class="section-title">Arquitetura Validada &amp; Vitrine Funcional</h2>
+        <p class="section-desc">
+          Validamos o fluxo lógico no Excalidraw e construímos a interface funcional publicada no GitHub Pages.
+        </p>
+      </div>
+
+      <!-- Parte A: Carrossel do Excalidraw -->
+      <div class="carousel-card">
+        <div class="carousel-grid">
+          <div class="carousel-media">
+            <img
+              id="carousel-img"
+              src="img/01-casos-uso.png"
+              alt="Diagrama do Excalidraw"
+              onerror="this.style.display='none'; document.getElementById('carousel-fallback').style.display='flex';"
+            />
+            <div id="carousel-fallback" class="media-placeholder">
+              <strong id="fallback-title">Imagem não encontrada</strong>
+              <span>Exporte este quadro do Excalidraw como PNG e salve em <code id="fallback-path">img/01-casos-uso.png</code></span>
+            </div>
+          </div>
+
+          <div class="carousel-info">
+            <span id="carousel-step" class="tag">Etapa 1 de 5</span>
+            <h3 id="carousel-title">1. Casos de Uso</h3>
+            <p id="carousel-desc">
+              Mostra a tela principal de objetos perdidos e os dois gatilhos centrais do sistema: cadastrar um novo item encontrado e reivindicar um item da lista.
+            </p>
+
+            <div class="carousel-controls">
+              <button type="button" id="btn-prev" class="btn-nav">← Anterior</button>
+              <div id="carousel-dots" class="carousel-dots"></div>
+              <button type="button" id="btn-next" class="btn-nav">Próximo →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Parte B: Vitrine (Laço de Repetição + Decisão) -->
+      <div class="vitrine-wrapper">
+        <h3 class="sub-heading">Simulação da Vitrine (Laço <code>for / while</code> + Regra <code>if / else</code>)</h3>
+        <!-- TROQUE AQUI: 3 cards de exemplo do projeto -->
+        <div class="grid-3">
+          <div class="card item-card">
+            <span class="status disponivel">Disponível</span>
+            <h3>Garrafa Térmica Metal</h3>
+            <p><strong>Descrição:</strong> Garrafa preta de 500ml com adesivo na tampa.</p>
+            <p><strong>Local:</strong> Laboratório 02 • 10/12</p>
+          </div>
+
+          <div class="card item-card">
+            <span class="status disponivel">Disponível</span>
+            <h3>Carregador Portátil Azul</h3>
+            <p><strong>Descrição:</strong> Power bank 10.000mAh com cabo curto USB-C.</p>
+            <p><strong>Local:</strong> Biblioteca • 09/12</p>
+          </div>
+
+          <div class="card item-card">
+            <span class="status pendente">Pendente</span>
+            <h3>Casaco Branco Feminino</h3>
+            <p><strong>Descrição:</strong> Moletom branco tamanho M deixado na cadeira.</p>
+            <p><strong>Local:</strong> Sala 104 • 08/12</p>
+          </div>
+        </div>
+
+        <div class="logic-box">
+          <p><strong>Regra de Decisão (if / else):</strong> <strong>SE</strong> o aluno confirmar os dados do objeto → <strong>Liberar retirada</strong>; <strong>SENÃO</strong> → <strong>Manter como Pendente</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOCO 5 DO PITCH: PROJEÇÃO ("Projetados, os resultados podem ser aqueles") -->
+  <section id="projecao" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Bloco 05 • Projeção &amp; Futuro</span>
+        <h2 class="section-title">Próximos Passos e Impacto Esperado</h2>
+        <p class="section-desc">
+          Com a validação do MVP concluída, a evolução do projeto mira a operação real em todo o campus.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="step-badge">Fase 01</span>
+          <!-- TROQUE AQUI: Próximo passo técnico -->
+          <h3>Banco de Dados Real (SQL)</h3>
+          <p>Conectar a vitrine às tabelas <code>Usuario</code> e <code>Item</code> com persistência real e painel administrativo da secretaria.</p>
+        </div>
+        <div class="card">
+          <span class="step-badge">Fase 02</span>
+          <!-- TROQUE AQUI: Próximo passo de produto -->
+          <h3>Notificação Automática</h3>
+          <p>Disparar alertas por e-mail institucional ou WhatsApp assim que um objeto compatível for cadastrado.</p>
+        </div>
+        <div class="card">
+          <span class="step-badge">Impacto</span>
+          <!-- TROQUE AQUI: Resultado projetado -->
+          <h3>Devolução Ágil no Campus</h3>
+          <p>Reduzir o acúmulo de objetos perdidos e aumentar a taxa de recuperação em até 80% nas primeiras semanas de uso.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOCO 6 DO PITCH: FECHAMENTO / CALL TO ACTION & EQUIPE ("Se você acredita nesse time, vem comigo") -->
+  <section id="equipe" class="section bg-soft">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Bloco 06 • Fechamento &amp; Time</span>
+        <h2 class="section-title">Quem Vai Fazer Isso Acontecer</h2>
+        <!-- TROQUE AQUI: Frase de fechamento / Call to Action do time -->
+        <p class="section-desc">
+          Unimos visão de gestão (GTI 1º Período) e engenharia de software (ADS 3º Período) para transformar problemas reais em soluções práticas.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-photo-frame">
+          <!-- TROQUE AQUI: Salve a foto da equipe como "equipe.jpg" dentro da pasta "img/" -->
+          <img
+            src="img/equipe.jpg"
+            alt="Foto da equipe do projeto"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="media-placeholder team-placeholder">
+            <strong>Foto da Equipe</strong>
+            <span>Tire uma foto do grupo no laboratório e salve em <code>img/equipe.jpg</code></span>
+          </div>
+        </div>
+
+        <div class="card team-list-card">
+          <h3>Integrantes &amp; Papéis</h3>
+          <!-- TROQUE AQUI: Nomes, cursos e links da equipe -->
+          <ul class="team-list">
+            <li>
+              <strong>Nome do Integrante 1</strong> — GTI (1º Período) • <em>Ideação &amp; Pitch</em><br />
+              <a href="https://linkedin.com" target="_blank">LinkedIn</a> • <a href="https://github.com" target="_blank">GitHub</a>
+            </li>
+            <li>
+              <strong>Nome do Integrante 2</strong> — GTI (1º Período) • <em>LGPD &amp; Regras</em><br />
+              <a href="https://linkedin.com" target="_blank">LinkedIn</a> • <a href="https://github.com" target="_blank">GitHub</a>
+            </li>
+            <li>
+              <strong>Nome do Integrante 3</strong> — ADS (3º Período) • <em>Banco de Dados &amp; Lógica</em><br />
+              <a href="https://linkedin.com" target="_blank">LinkedIn</a> • <a href="https://github.com" target="_blank">GitHub</a>
+            </li>
+            <li>
+              <strong>Nome do Integrante 4</strong> — ADS (3º Período) • <em>Landing Page &amp; GitHub Pages</em><br />
+              <a href="https://linkedin.com" target="_blank">LinkedIn</a> • <a href="https://github.com" target="_blank">GitHub</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CALL TO ACTION FINAL -->
+      <div class="cta-banner">
+        <h3>Acredita nessa solução? Acompanhe nosso código e documentação!</h3>
+        <div class="hero-actions">
+          <!-- TROQUE AQUI: Link do repositório GitHub da equipe -->
+          <a href="https://github.com/" target="_blank" class="btn-primary">Acessar Repositório &amp; README.md</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container">
+      <h3>TechFounder — Ideathon FASUP</h3>
+      <p>Projeto desenvolvido na oficina prática de Ideação, Lógica, Banco de Dados, LGPD e GitHub.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
